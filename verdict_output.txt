@@ -1,0 +1,31 @@
+Input type: url
+Language: en
+
+Main claim:
+"Breast cancer: pathogenesis and treatments"
+
+Verdict:
+True / Supported
+
+Confidence:
+High
+
+Short explanation:
+Afirmația este susținută de dovezile analizate, iar sursele favorabile sunt mai puternice decât cele contradictorii.
+
+Evidence summary:
+- Supporting evidence score: 227
+- Refuting evidence score: 0
+- Mixed evidence score: 0
+
+Top sources considered:
+1. [65] Breast cancer: pathogenesis and treatments - PubMed | stance=support | author=Unknown | url=https://pubmed.ncbi.nlm.nih.gov/39966355/
+2. [62] Breast Cancer: Pathophysiology and Treatment | stance=support | author=Jyoti Kolpe , Revati Latane , Chitra Naik, Dr. Tushar Shelke, | url=https://ijpsjournal.com/article/Breast+Cancer+Pathophysiology+and+Treatment
+3. [55] Breast cancer: pathogenesis and treatments - PMC | stance=unknown | author=Unknown | url=https://pmc.ncbi.nlm.nih.gov/articles/PMC11836418/
+4. [55] Frontiers | Breast cancer pathogenesis, diagnosis and treatment: a comprehensive review | stance=support | author=Unknown | url=https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1773232/full
+5. [45] Breast cancer: pathogenesis and treatments | Signal Transduction and Targeted Therapy | stance=support | author=Unknown | url=https://www.nature.com/articles/s41392-024-02108-4
+
+Limitations:
+- Rezultatul depinde de sursele accesibile online la momentul analizei.
+- Unele surse pot avea conținut incomplet sau dificil de extras automat.
+- Poziția surselor este estimată pe baza textului extras.

@@ -1,0 +1,31 @@
+Input type: text
+Language: ro
+
+Main claim:
+"Uniunea Europeană a interzis centralele pe gaz din 2026"
+
+Verdict:
+False / Refuted
+
+Confidence:
+High
+
+Short explanation:
+Afirmația este infirmată de dovezile analizate, iar sursele de refutare au o greutate mai mare decât cele de susținere.
+
+Evidence summary:
+- Supporting evidence score: 35
+- Refuting evidence score: 227
+- Mixed evidence score: 0
+
+Top sources considered:
+1. [65] DEZINFORMARE: „Uniunea Europeană interzice centralele de apartament” - Reprezentanța în România | stance=refute | author=Unknown | url=https://romania.representation.ec.europa.eu/news/dezinformare-uniunea-europeana-interzice-centralele-de-apartament-2024-04-03_ro
+2. [62] Noile reguli UE pentru clădiri: când vor fi eliminate centralele pe gaz | stance=refute | author=Gabriela Iordan | url=https://ziarulromanesc.de/centralele-pe-gaz-interzise-ue/
+3. [60] Comisia Europeană NU interzice instalarea și folosirea centralelor pe gaz | stance=refute | author=Avocatnet.ro | url=https://www.avocatnet.ro/articol_65898/Comisia-European%C4%83-NU-interzice-instalarea-%C8%99i-folosirea-centralelor-pe-gaz.html
+4. [40] Ce se va întâmpla cu centralele pe gaz. România are termen până în mai 2026 | stance=refute | author=Unknown | url=https://www.capital.ro/ce-se-va-intampla-cu-centralele-pe-gaz-romania-are-termen-pana-in-mai-2026.html
+5. [35] Adio centrale pe gaz! Data de la care UE le interzice complet, stabilită | stance=support | author=Unknown | url=https://evz.ro/ue-interzice-centralele-gaz.html
+
+Limitations:
+- Rezultatul depinde de sursele accesibile online la momentul analizei.
+- Unele surse pot avea conținut incomplet sau dificil de extras automat.
+- Poziția surselor este estimată pe baza textului extras.
